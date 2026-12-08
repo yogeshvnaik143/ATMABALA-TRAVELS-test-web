@@ -1,0 +1,6 @@
+{
+  "name": "Atmabala Gokarna",
+  "description": "Premier multi-service local business group in Gokarna, Karnataka uniting Atmabala Travels, Atmabala Stays, Welcome Point Insurance, and Welcome Digital Point.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
